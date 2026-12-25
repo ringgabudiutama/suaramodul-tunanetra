@@ -1,0 +1,12 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+
+# Berisi kode petugas dan modul unggahan: jangan di-commit
+.env*
+!.env.example
+data/
+
+# Salinan versi lama, cukup di laptop
+cadangan/

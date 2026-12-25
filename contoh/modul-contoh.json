@@ -1,0 +1,89 @@
+{
+  "id": "contoh-basis-data",
+  "judul": "Pengantar Basis Data",
+  "mataKuliah": "Basis Data",
+  "pengajar": "Modul contoh",
+  "status": "terbit",
+  "dibuat": "2026-12-25T00:00:00.000Z",
+  "diterbitkan": "2026-12-25T00:00:00.000Z",
+  "halaman": [
+    {
+      "nomor": 1,
+      "sudahDiperiksa": true,
+      "blok": [
+        {
+          "id": "a1",
+          "jenis": "judul",
+          "teks": "Pengantar Basis Data"
+        },
+        {
+          "id": "a2",
+          "jenis": "paragraf",
+          "teks": "Basis data adalah kumpulan data yang disimpan secara teratur supaya mudah dicari, diubah, dan dihapus. Contoh paling dekat dengan mahasiswa adalah sistem akademik kampus. Di dalamnya tersimpan nama mahasiswa, mata kuliah yang diambil, serta nilai setiap semester."
+        },
+        {
+          "id": "a3",
+          "jenis": "paragraf",
+          "teks": "Tanpa basis data, petugas harus membuka berkas satu per satu hanya untuk menemukan nilai seorang mahasiswa. Cara ini lambat dan mudah menimbulkan kesalahan, apalagi kalau datanya mencapai ribuan baris."
+        },
+        {
+          "id": "a4",
+          "jenis": "subjudul",
+          "teks": "Mengapa tidak memakai lembar kerja saja"
+        },
+        {
+          "id": "a5",
+          "jenis": "paragraf",
+          "teks": "Lembar kerja seperti Excel cukup untuk data kecil yang dikelola satu orang. Masalah mulai muncul ketika banyak orang mengubah data yang sama pada waktu bersamaan. Perubahan seseorang bisa menimpa perubahan orang lain tanpa disadari."
+        },
+        {
+          "id": "a6",
+          "jenis": "paragraf",
+          "teks": "Ada tiga alasan utama memakai basis data:"
+        },
+        {
+          "id": "a7",
+          "jenis": "daftar",
+          "teks": "Data tidak perlu ditulis berulang kali.\nBanyak pengguna bisa bekerja pada saat yang sama.\nHak akses bisa diatur untuk setiap pengguna."
+        }
+      ]
+    },
+    {
+      "nomor": 2,
+      "sudahDiperiksa": true,
+      "blok": [
+        {
+          "id": "b1",
+          "jenis": "judul",
+          "teks": "Tabel, baris, dan kolom"
+        },
+        {
+          "id": "b2",
+          "jenis": "paragraf",
+          "teks": "Data di dalam basis data relasional disimpan dalam bentuk tabel. Setiap tabel mewakili satu jenis hal, misalnya mahasiswa atau mata kuliah. Baris menyimpan satu data, sedangkan kolom menjelaskan sifat dari data tersebut."
+        },
+        {
+          "id": "b3",
+          "jenis": "gambar",
+          "teks": "Tabel mahasiswa dengan tiga kolom: NIM, nama, dan kelas. Isinya dua mahasiswa. Pertama, NIM 1001, Sinta, kelas TI 2A. Kedua, NIM 1002, Bayu, kelas TI 2B."
+        },
+        {
+          "id": "b4",
+          "jenis": "subjudul",
+          "teks": "Kunci utama"
+        },
+        {
+          "id": "b5",
+          "jenis": "paragraf",
+          "teks": "Kunci utama atau primary key adalah kolom yang nilainya selalu berbeda untuk setiap baris. Pada tabel mahasiswa, NIM cocok dijadikan kunci utama karena tidak mungkin ada dua mahasiswa dengan NIM yang sama. Nama tidak cocok, karena dua orang bisa memiliki nama yang persis sama."
+        },
+        {
+          "id": "b6",
+          "jenis": "paragraf",
+          "teks": "Kunci utama juga dipakai untuk menghubungkan satu tabel dengan tabel lain. Saat nilai mahasiswa disimpan, kita cukup mencatat NIM tanpa menulis ulang nama dan kelasnya."
+        }
+      ]
+    }
+  ],
+  "contoh": true
+}
